@@ -1,7 +1,7 @@
-const VERSION="0.7.1";
+const VERSION="0.8";
 const ASSETS={
-  "index.html": "cdbb69059314272f13b1055984dc97199d712ca2e2e9b288147017ef197320e1",
-  "manifest.webmanifest": "f5dfb9ca16a540dae8e8b9cc6e205022528700172666415a48cb4464b84ec237",
+  "index.html": "3ffa5745c8ddfb2e71b6f340d1b1313b8e0628c501bb3bfe3b59c1039850705e",
+  "manifest.webmanifest": "ffe6244caaa11f96dfa76dcd060464b5819275d19e3903394dea845e51aec84e",
   "icon-192.png": "b4f6330f9a7126cbfa677b4f61ac53ee70e0c48afe8aa1fc52b7db701a9885a8",
   "icon-512.png": "a04d22fcc9173f780fba48e733a328be0f973fdca892f0e25f08661a60bfcdb2"
 };
