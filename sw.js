@@ -1,9 +1,17 @@
-const VERSION="0.8.1";
+const VERSION="0.8.2";
 const ASSETS={
-  "index.html": "f7eaa0e7f6efd42f90ae11e28ee760ede9b36de78f9728d1d8a4b89f0b343998",
-  "manifest.webmanifest": "ffe6244caaa11f96dfa76dcd060464b5819275d19e3903394dea845e51aec84e",
+  "SOUND-CREDITS.txt": "8788bda087e0e4917e2cc6b49eb771697f271ead865e6862b33c3e478b7077ea",
   "icon-192.png": "0501f048df443d3f31778bac74c57963503d65bd747c871b1cdaca01c2c0738d",
-  "icon-512.png": "c4a9257d834932dc3a93ee37debfda7f3c3419481e694c2faf0afe5d879ce403"
+  "icon-512.png": "c4a9257d834932dc3a93ee37debfda7f3c3419481e694c2faf0afe5d879ce403",
+  "index.html": "b0ce12abecc1ba8d7231decb4fb64ba7e3b32522ea5a730fb9ae5f829c63e273",
+  "manifest.webmanifest": "ffe6244caaa11f96dfa76dcd060464b5819275d19e3903394dea845e51aec84e",
+  "sounds/bell.mp3": "672df66fa112638f86b285433ca5ebcc060153ea673a7e950d9ea0c718444c46",
+  "sounds/key-01.mp3": "bb37edcbddcfa73e29780d5dbe9cacf8378366de242082bc75c56284a10f63aa",
+  "sounds/key-02.mp3": "0a97a653f67725719e4c7c976874966ec29fc821c36a19287f7b898d46735f0c",
+  "sounds/key-03.mp3": "5851f868183542f7853fcb0d49f15b389dbfeadcf5a3e6babf177230f5f0825d",
+  "sounds/key-04.mp3": "7693f8cbe230f1d416bc6e01bdc1c3a7ed0b31680e192b65d6ddcde5f4329f89",
+  "sounds/key-05.mp3": "067d53cd5b9df3f93e1f3ec694cdb2a9c7e797677b1265f79bc6264e9c696627",
+  "sounds/key-06.mp3": "297c2ada894ad5cb9a0b295b28b1f83998c8e98762b09715dee47c71eee615f2"
 };
 // Versioned, scope-isolated static cache. No manuscript data or IndexedDB access.
 const ROOT=new URL(self.registration.scope);

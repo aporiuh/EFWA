@@ -1,0 +1,14 @@
+Scriptorium v0.8.2 — Sound acknowledgements
+
+Mechanical typewriter keystrokes 01–06 by BryanSaraiva, Freesound. CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
+https://freesound.org/people/BryanSaraiva/sounds/820348/
+https://freesound.org/people/BryanSaraiva/sounds/820349/
+https://freesound.org/people/BryanSaraiva/sounds/820350/
+https://freesound.org/people/BryanSaraiva/sounds/820351/
+https://freesound.org/people/BryanSaraiva/sounds/820352/
+https://freesound.org/people/BryanSaraiva/sounds/820353/
+
+Typewriter Bell by ramsamba, Freesound. CC0 1.0: https://creativecommons.org/publicdomain/zero/1.0/
+https://freesound.org/people/ramsamba/sounds/318687/
+
+Changes: converted to mono 44.1 kHz MP3 and adjusted volume.
