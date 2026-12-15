@@ -1,9 +1,9 @@
-const VERSION="0.8";
+const VERSION="0.8.1";
 const ASSETS={
-  "index.html": "3ffa5745c8ddfb2e71b6f340d1b1313b8e0628c501bb3bfe3b59c1039850705e",
+  "index.html": "f7eaa0e7f6efd42f90ae11e28ee760ede9b36de78f9728d1d8a4b89f0b343998",
   "manifest.webmanifest": "ffe6244caaa11f96dfa76dcd060464b5819275d19e3903394dea845e51aec84e",
-  "icon-192.png": "b4f6330f9a7126cbfa677b4f61ac53ee70e0c48afe8aa1fc52b7db701a9885a8",
-  "icon-512.png": "a04d22fcc9173f780fba48e733a328be0f973fdca892f0e25f08661a60bfcdb2"
+  "icon-192.png": "0501f048df443d3f31778bac74c57963503d65bd747c871b1cdaca01c2c0738d",
+  "icon-512.png": "c4a9257d834932dc3a93ee37debfda7f3c3419481e694c2faf0afe5d879ce403"
 };
 // Versioned, scope-isolated static cache. No manuscript data or IndexedDB access.
 const ROOT=new URL(self.registration.scope);
