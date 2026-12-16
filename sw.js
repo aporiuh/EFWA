@@ -1,10 +1,10 @@
-const VERSION="0.8.2";
+const VERSION="0.8.3";
 const ASSETS={
-  "SOUND-CREDITS.txt": "8788bda087e0e4917e2cc6b49eb771697f271ead865e6862b33c3e478b7077ea",
+  "SOUND-CREDITS.txt": "c4e318a36d229f60e455bc34e3accf2bf9318c6a8b2ab54ed1cf619bf6a0e36d",
   "icon-192.png": "0501f048df443d3f31778bac74c57963503d65bd747c871b1cdaca01c2c0738d",
   "icon-512.png": "c4a9257d834932dc3a93ee37debfda7f3c3419481e694c2faf0afe5d879ce403",
-  "index.html": "b0ce12abecc1ba8d7231decb4fb64ba7e3b32522ea5a730fb9ae5f829c63e273",
-  "manifest.webmanifest": "ffe6244caaa11f96dfa76dcd060464b5819275d19e3903394dea845e51aec84e",
+  "index.html": "a766cb80ef9d698f6b8e9d367b319a602157aa7b6eeaeb5ed2054ca4c0929583",
+  "manifest.webmanifest": "3e680fdf538920c1426d5c93cb8d54c2fcaa6ec7fddfe9c64369989b891b3d87",
   "sounds/bell.mp3": "672df66fa112638f86b285433ca5ebcc060153ea673a7e950d9ea0c718444c46",
   "sounds/key-01.mp3": "bb37edcbddcfa73e29780d5dbe9cacf8378366de242082bc75c56284a10f63aa",
   "sounds/key-02.mp3": "0a97a653f67725719e4c7c976874966ec29fc821c36a19287f7b898d46735f0c",
@@ -39,7 +39,7 @@ async function cached(name){const c=await caches.open(CACHE);let r=await c.match
  // Recover an evicted asset only if it belongs to this exact edition.
  r=await verified(name);await c.put(url(name),r.clone());return r;
 }
-function unavailable(){return new Response('<!doctype html><meta name="viewport" content="width=device-width,initial-scale=1"><title>Scriptorium unavailable</title><h1>The study is temporarily unavailable</h1><p>The cached edition is incomplete. Reconnect, close all Scriptorium tabs or installed windows, then reopen. Do not clear website data: your manuscripts are stored separately.</p>',{status:503,headers:{'Content-Type':'text/html; charset=utf-8','Cache-Control':'no-store'}})}
+function unavailable(){return new Response('<!doctype html><meta name="viewport" content="width=device-width,initial-scale=1"><title>The Cheveret unavailable</title><h1>The study is temporarily unavailable</h1><p>The cached edition is incomplete. Reconnect, close all Cheveret tabs or installed windows, then reopen. Do not clear website data: your manuscripts are stored separately.</p>',{status:503,headers:{'Content-Type':'text/html; charset=utf-8','Cache-Control':'no-store'}})}
 self.addEventListener('fetch',e=>{
  const r=e.request;if(r.method!=='GET')return;const u=new URL(r.url);if(u.origin!==ROOT.origin)return;
  const route=u.pathname===ROOT.pathname||u.pathname===new URL('index.html',ROOT).pathname;
