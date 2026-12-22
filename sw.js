@@ -1,9 +1,9 @@
-const VERSION="0.10.0";
+const VERSION="0.10.1";
 const ASSETS={
   "SOUND-CREDITS.txt": "c4e318a36d229f60e455bc34e3accf2bf9318c6a8b2ab54ed1cf619bf6a0e36d",
   "icon-192.png": "0501f048df443d3f31778bac74c57963503d65bd747c871b1cdaca01c2c0738d",
   "icon-512.png": "c4a9257d834932dc3a93ee37debfda7f3c3419481e694c2faf0afe5d879ce403",
-  "index.html": "560931ad9f569598dfd4a61c5b0da309dc0937992e4de1da4a584389497b2c06",
+  "index.html": "2efca1d2c567a54d156641ae28179e6f9f74110cd11574e5f937d09ce77138b2",
   "manifest.webmanifest": "3e680fdf538920c1426d5c93cb8d54c2fcaa6ec7fddfe9c64369989b891b3d87",
   "sounds/bell.mp3": "672df66fa112638f86b285433ca5ebcc060153ea673a7e950d9ea0c718444c46",
   "sounds/key-01.mp3": "bb37edcbddcfa73e29780d5dbe9cacf8378366de242082bc75c56284a10f63aa",
